@@ -40,6 +40,34 @@
 <tr>
 <td width="50%" valign="top">
 
+### 💬 [CaptionMate](https://github.com/mixiboo/CaptionMate-Release)
+
+영상 편집할 때 자막 위치를 맞춰 주는 Android 앱
+
+Edits · CapCut 위에 가이드 선 표시 · 위치 프리셋 저장
+
+`Kotlin` `Jetpack Compose` `Supabase`
+
+[![release](https://img.shields.io/github/v/release/mixiboo/CaptionMate-Release?style=flat-square&color=8b5cf6&label=release)](https://github.com/mixiboo/CaptionMate-Release/releases/latest)
+
+</td>
+<td width="50%" valign="top">
+
+### ⌚ [헬스 브릿지](https://github.com/mixiboo/HealthBridge)
+
+애플워치 운동 기록을 Samsung Health로 옮겨 주는 Android 앱
+
+운동 · 심박수 · 칼로리 옮기기 · 중복 없이 추가
+
+`Kotlin` `Jetpack Compose` `Health Connect`
+
+[![release](https://img.shields.io/github/v/release/mixiboo/HealthBridge?style=flat-square&color=8b5cf6&label=release)](https://github.com/mixiboo/HealthBridge/releases/latest)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🤖 [StudioMin](https://github.com/mixiboo/StudioMin)
 
 디스코드 서버 감사 로그 봇
